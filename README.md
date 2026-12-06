@@ -472,6 +472,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Hamsiny-C/leetcode-java/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -498,6 +499,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Hamsiny-C/leetcode-java/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -516,4 +518,5 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Hamsiny-C/leetcode-java/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 <!---LeetCode Topics End-->
