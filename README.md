@@ -101,6 +101,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Hamsiny-C/leetcode-java/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/Hamsiny-C/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Hamsiny-C/leetcode-java/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Hamsiny-C/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
@@ -176,6 +177,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Hamsiny-C/leetcode-java/tree/main/0001-two-sum/) | Easy |
 | [0049-group-anagrams](https://github.com/Hamsiny-C/leetcode-java/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Hamsiny-C/leetcode-java/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Hamsiny-C/leetcode-java/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
