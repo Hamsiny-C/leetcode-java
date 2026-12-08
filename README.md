@@ -154,6 +154,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [1470-shuffle-the-array](https://github.com/Hamsiny-C/leetcode-java/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Hamsiny-C/leetcode-java/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1590-make-sum-divisible-by-p](https://github.com/Hamsiny-C/leetcode-java/tree/main/1590-make-sum-divisible-by-p/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/Hamsiny-C/leetcode-java/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/Hamsiny-C/leetcode-java/tree/main/1899-merge-triplets-to-form-target-triplet/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Hamsiny-C/leetcode-java/tree/main/1929-concatenation-of-array/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/Hamsiny-C/leetcode-java/tree/main/2090-k-radius-subarray-averages/) | Medium |
@@ -176,6 +177,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hamsiny-C/leetcode-java/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Hamsiny-C/leetcode-java/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1590-make-sum-divisible-by-p](https://github.com/Hamsiny-C/leetcode-java/tree/main/1590-make-sum-divisible-by-p/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/Hamsiny-C/leetcode-java/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
