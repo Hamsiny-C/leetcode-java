@@ -394,6 +394,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [0620-not-boring-movies](https://github.com/Hamsiny-C/leetcode-java/tree/main/0620-not-boring-movies/) | Easy |
 | [1148-article-views-i](https://github.com/Hamsiny-C/leetcode-java/tree/main/1148-article-views-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/Hamsiny-C/leetcode-java/tree/main/1193-monthly-transactions-i/) | Medium |
+| [1280-students-and-examinations](https://github.com/Hamsiny-C/leetcode-java/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Hamsiny-C/leetcode-java/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
