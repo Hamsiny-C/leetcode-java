@@ -405,6 +405,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [1193-monthly-transactions-i](https://github.com/Hamsiny-C/leetcode-java/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1280-students-and-examinations](https://github.com/Hamsiny-C/leetcode-java/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Hamsiny-C/leetcode-java/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+| [1873-calculate-special-bonus](https://github.com/Hamsiny-C/leetcode-java/tree/main/1873-calculate-special-bonus/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
