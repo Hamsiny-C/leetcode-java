@@ -302,6 +302,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Hamsiny-C/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/Hamsiny-C/leetcode-java/tree/main/0049-group-anagrams/) | Medium |
 | [0205-isomorphic-strings](https://github.com/Hamsiny-C/leetcode-java/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/Hamsiny-C/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
@@ -453,6 +454,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Hamsiny-C/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Hamsiny-C/leetcode-java/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/Hamsiny-C/leetcode-java/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/Hamsiny-C/leetcode-java/tree/main/0496-next-greater-element-i/) | Easy |
@@ -555,4 +557,8 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Hamsiny-C/leetcode-java/tree/main/0938-range-sum-of-bst/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Hamsiny-C/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
