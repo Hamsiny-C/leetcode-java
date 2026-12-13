@@ -9,22 +9,24 @@ class Solution {
             pq.add(d);
         }
         int[][] ans=new int[k][2];
-        boolean[] visited=new boolean[points.length];
+        int limit=0;
         for(int j=0;j<k;j++){
-            int min=pq.poll();
+             limit=pq.poll();
+        }
+        int index=0;
          for(int i=0;i<points.length;i++){
             int x=points[i][0];
             int y=points[i][1];
             int d=(x*x)+(y*y);
-               if(!visited[i]){
-               if(min==d){
-                ans[j]=points[i];
-                visited[i]=true;
-                break;
+              
+               if(limit>=d && index<k){
+                ans[index]=points[i];
+                index=index+1;
+               
                }
                }
-            }
-        }
+        
+        
         return ans;
     }
 }
