@@ -245,6 +245,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/Hamsiny-C/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Hamsiny-C/leetcode-java/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -545,6 +546,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0797-all-paths-from-source-to-target](https://github.com/Hamsiny-C/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Hamsiny-C/leetcode-java/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -552,6 +554,7 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | [0199-binary-tree-right-side-view](https://github.com/Hamsiny-C/leetcode-java/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Hamsiny-C/leetcode-java/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Hamsiny-C/leetcode-java/tree/main/0226-invert-binary-tree/) | Easy |
+| [0797-all-paths-from-source-to-target](https://github.com/Hamsiny-C/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -607,4 +610,12 @@ This repository contains my solutions to LeetCode problems using **Java**. My go
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Hamsiny-C/leetcode-java/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/Hamsiny-C/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/Hamsiny-C/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 <!---LeetCode Topics End-->
